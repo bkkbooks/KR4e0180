@@ -26,6 +26,7 @@ markers:
   - {type: line-break, offset: 13, content: '', id: KR4e0180_WYG_005-1a04}
   - {type: indent, offset: 13, content: 　　　, id: KR4e0180_WYG_005-bkkind6}
   - {type: punctuation, offset: 17, content: (, id: KR4e0180_WYG_005-bkkpn1}
+  - {type: voice, offset: 17, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 19, content: /, id: KR4e0180_WYG_005-bkkpn2}
   - {type: punctuation, offset: 21, content: ), id: KR4e0180_WYG_005-bkkpn3}
   - {type: 'kr:newline', offset: 21, content: '
@@ -46,6 +47,7 @@ markers:
   - {type: line-break, offset: 77, content: '', id: KR4e0180_WYG_005-1a08}
   - {type: indent, offset: 77, content: 　　　, id: KR4e0180_WYG_005-bkkind7}
   - {type: punctuation, offset: 86, content: (, id: KR4e0180_WYG_005-bkkpn4}
+  - {type: voice, offset: 86, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 87, content: /, id: KR4e0180_WYG_005-bkkpn5}
   - {type: punctuation, offset: 88, content: ), id: KR4e0180_WYG_005-bkkpn6}
   - {type: 'kr:newline', offset: 88, content: '
@@ -1693,6 +1695,7 @@ markers:
       ', id: KR4e0180_WYG_005-bkkkrnewl407}
   - {type: line-break, offset: 6711, content: '', id: KR4e0180_WYG_005-23b03}
   - {type: punctuation, offset: 6718, content: (, id: KR4e0180_WYG_005-bkkpn7}
+  - {type: voice, offset: 6718, length: 4, name: note, id: n3}
   - {type: punctuation, offset: 6720, content: /, id: KR4e0180_WYG_005-bkkpn8}
   - {type: punctuation, offset: 6722, content: ), id: KR4e0180_WYG_005-bkkpn9}
   - {type: 'kr:newline', offset: 6734, content: '
@@ -1704,6 +1707,7 @@ markers:
       ', id: KR4e0180_WYG_005-bkkkrnewl409}
   - {type: line-break, offset: 6755, content: '', id: KR4e0180_WYG_005-23b05}
   - {type: punctuation, offset: 6757, content: (, id: KR4e0180_WYG_005-bkkpn10}
+  - {type: voice, offset: 6757, length: 15, name: note, id: n4}
   - {type: punctuation, offset: 6765, content: /, id: KR4e0180_WYG_005-bkkpn11}
   - {type: punctuation, offset: 6772, content: ), id: KR4e0180_WYG_005-bkkpn12}
   - {type: 'kr:newline', offset: 6783, content: '
@@ -2311,4 +2315,4 @@ markers:
 
       ', id: KR4e0180_WYG_005-bkkkrnewl557}
   back: []
-hash: sha256:11f92cd6020e62c613481325ae3001d992b37c510b7362b93b25fcfb7a43df91
+hash: sha256:4c533ff568bef7a1836ee3105d2428ef2f97d42bb6c245d88f8128183f1d9329
